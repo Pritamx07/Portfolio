@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pritam Panja - Professional Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Dark/Light Mode Toggle -->
+    <div class="theme-toggle" id="theme-toggle">
+        <i class="fas fa-moon"></i>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="nav-brand">Portfolio</div>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#home" class="nav-link active" data-section="home">Home</a>
+                    <a href="#about" class="nav-link" data-section="about">About</a>
+                    <a href="#experience" class="nav-link" data-section="experience">Experience</a>
+                    <a href="#projects" class="nav-link" data-section="projects">Projects</a>
+                    <a href="#contact" class="nav-link" data-section="contact">Contact Me</a>
+                </div>
+                <div class="nav-toggle" id="nav-toggle">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+        </div>
+        <div class="home-container">
+            <div class="home-content">
+                <h1 class="home-title">
+                    <span class="title-normal">Hi, I'm </span>
+                    <span class="title-gradient">Pritam Panja</span>
+                </h1>
+                <p class="home-description">
+                    Full Stack Developer passionate about creating 
+                    <span class="highlight">beautiful, functional digital experiences</span> that make a difference.
+                </p>
+                <div class="home-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('projects')">
+                        <i class="fas fa-bolt"></i>
+                        View My Work
+                    </button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('about')">
+                        Learn More
+                    </button>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.instagram.com/pritampanja007/" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pritam-panja-443517278/" target="_blank" class="social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.facebook.com/pritam.panja.2025" target="_blank" class="social-link">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+                <div class="scroll-indicator" onclick="scrollToSection('about')">
+                    <i class="fas fa-arrow-down"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-divider"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-description">
+                    As a passionate full-stack developer, I'm driven to build engaging web applications from front to back. 
+                    I'm actively expanding my skills and eager to contribute to innovative projects, bringing a fresh perspective 
+                    and a strong commitment to learning.
+                </p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>My Journey</h3>
+                    <p>
+                        Started as a self-taught developer, I've grown into a full-stack engineer who bridges 
+                        the gap between design and development. I believe great software comes from understanding 
+                        both user needs and technical constraints.
+                    </p>
+                    <p>
+                        When I'm not coding, you'll find me exploring new technologies, contributing to open source,
+                        or mentoring aspiring developers in my community.
+                    </p>
+                    <div class="tags">
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">UI/UX</span>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="profile-img-container">
+                        <img src="public/IMG_20230120_133537.jpg" alt="Pritam Panja" class="profile-img">
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills-section">
+                <h4>Technical Skills</h4>
+                <div class="skills-category">
+                    <h5>Frontend</h5>
+                    <div class="skills-tags">
+                        <span class="skill-tag">React</span>
+                        <span class="skill-tag">TypeScript</span>
+                        <span class="skill-tag">Tailwind CSS</span>
+                        <span class="skill-tag">Next.js</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h5>Backend</h5>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Node.js</span>
+                        <span class="skill-tag">Python</span>
+                        <span class="skill-tag">PostgreSQL</span>
+                        <span class="skill-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="skills-category">
+                    <h5>Tools & Others</h5>
+                    <div class="skills-tags">
+                        <span class="skill-tag">Git</span>
+                        <span class="skill-tag">Docker</span>
+                        <span class="skill-tag">AWS</span>
+                        <span class="skill-tag">Figma</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlights">
+                <div class="highlight-card">
+                    <i class="fas fa-code highlight-icon" style="color: #3b82f6;"></i>
+                    <h4>Clean Code</h4>
+                    <p>Writing maintainable, scalable code with best practices and modern patterns.</p>
+                </div>
+                <div class="highlight-card">
+                    <i class="fas fa-palette highlight-icon" style="color: #8b5cf6;"></i>
+                    <h4>Design Focus</h4>
+                    <p>Creating intuitive user experiences with attention to detail and accessibility.</p>
+                </div>
+                <div class="highlight-card">
+                    <i class="fas fa-bolt highlight-icon" style="color: #eab308;"></i>
+                    <h4>Performance</h4>
+                    <p>Optimizing applications for speed, efficiency, and excellent user experience.</p>
+                </div>
+                <div class="highlight-card">
+                    <i class="fas fa-users highlight-icon" style="color: #10b981;"></i>
+                    <h4>Collaboration</h4>
+                    <p>Working effectively in teams and communicating complex ideas clearly.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="experience">
+        <div class="section-divider"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Experience</h2>
+                <p class="section-description">
+                    My current learning journey and development path.
+                </p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Current Learning Phase</h3>
+                        <span class="timeline-date">2023 - Present</span>
+                        <p>
+                            Currently, I'm intensely focused on building a strong foundation in full-stack development. 
+                            My learning path includes mastering core concepts in HTML, CSS, JavaScript, React and Node.js, 
+                            Express, Python, SQL. I'm actively engaged in reading documentation. My goal is to apply these 
+                            foundational skills to my first personal projects, which I'll be adding to my portfolio very soon.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Next Milestone</h3>
+                        <span class="timeline-date">Coming Soon</span>
+                        <p>
+                            Planning to complete my first full-stack project and contribute to open source projects.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-divider"></div>
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Projects</h2>
+                <p class="section-description">Exciting projects in development</p>
+            </div>
+            <div class="projects-content">
+                <div class="project-card in-progress">
+                    <div class="project-status">
+                        <i class="fas fa-code"></i>
+                        <span>In Progress</span>
+                    </div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>
+                        Building a modern e-commerce platform with React, Node.js, and MongoDB. Features include user authentication, 
+                        payment integration, and admin dashboard.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">Node.js</span>
+                        <span class="tech-tag">MongoDB</span>
+                    </div>
+                </div>
+                <div class="project-card in-progress">
+                    <div class="project-status">
+                        <i class="fas fa-mobile-alt"></i>
+                        <span>Planning</span>
+                    </div>
+                    <h3>Task Management App</h3>
+                    <p>
+                        Designing a collaborative task management application with real-time updates, 
+                        team collaboration features, and intuitive UI/UX.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">PostgreSQL</span>
+                    </div>
+                </div>
+                <div class="projects-note">
+                    <p><i class="fas fa-info-circle"></i> Check back soon for updates on these exciting projects!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="footer">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,0V46.29c47.79,22.2,103.59,32.17,158,28,70.36-5.37,136.33-33.31,206.8-37.5C438.64,32.43,512.34,53.67,583,72.05c69.27,18,138.3,24.88,209.4,13.08,36.15-6,69.85-17.84,104.45-29.34C989.49,25,1113-14.29,1200,52.47V0Z" opacity=".25" class="shape-fill"></path>
+                <path d="M0,0V15.81C13,36.92,27.64,56.86,47.69,72.05,99.41,111.27,165,111,224.58,91.58c31.15-10.15,60.09-26.07,89.67-39.8,40.92-19,84.73-46,130.83-49.67,36.26-2.85,70.9,9.42,98.6,31.56,31.77,25.39,62.32,62,103.63,73,40.44,10.79,81.35-6.69,119.13-24.28s75.16-39,116.92-43.05c59.73-5.85,113.28,22.88,168.9,38.84,30.2,8.66,59,6.17,87.09-7.5,22.43-10.89,48-26.93,60.65-49.24V0Z" opacity=".5" class="shape-fill"></path>
+                <path d="M0,0V5.63C149.93,59,314.09,71.32,475.83,42.57c43-7.64,84.23-20.12,127.61-26.46,59-8.63,112.48,12.24,165.56,35.4C827.93,77.22,886,95.24,951.2,90c86.53-7,172.46-45.71,248.8-84.81V0Z" class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Let's Connect</h3>
+                    <p>Ready to work together or just want to say hello?</p>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>123pritampanja@gmail.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <span>7384777825</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/pritampanja007/" target="_blank" class="footer-social-link">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pritam-panja-443517278/" target="_blank" class="footer-social-link">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="https://www.facebook.com/pritam.panja.2025" target="_blank" class="footer-social-link">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Made with <i class="fas fa-heart" style="color: #ef4444;"></i> by Pritam Panja</p>
+                <p class="copyright">© 2024 All rights reserved.</p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
